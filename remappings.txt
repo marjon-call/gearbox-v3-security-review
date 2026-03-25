@@ -1,0 +1,11 @@
+forge-std/=lib/forge-std/src/
+ds-test/=lib/forge-std/lib/ds-test/src/
+@openzeppelin/=deps/core-v3/node_modules/@openzeppelin/
+@gearbox-protocol/core-v2/=deps/core-v3/node_modules/@gearbox-protocol/core-v2/
+@gearbox-protocol/core-v3/contracts/=src/core-v3/
+@gearbox-protocol/oracles-v3/contracts/=src/oracles-v3/
+@gearbox-protocol/integrations-v3/contracts/=src/integrations-v3/
+@gearbox-protocol/sdk-gov/=deps/core-v3/node_modules/@gearbox-protocol/sdk-gov/
+@chainlink/=deps/core-v3/node_modules/@chainlink/
+@1inch/=node_modules/@1inch/
+@redstone-finance/=deps/oracles-v3/node_modules/@redstone-finance/

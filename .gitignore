@@ -1,0 +1,8 @@
+docsGetter.py
+out/
+cache/
+node_modules/
+nexus_build_result.yaml
+package-lock.json
+.DS_Store
+foundry.lock
